@@ -1,0 +1,6 @@
+prd_id,prd_key,prd_nm,prd_cost,prd_line,prd_start_dt,prd_end_dt 
+1,PRD001,Mountain Bike,500,M,01-01-2023,
+2,PRD002,Road Bike,750,R,01-01-2023,
+3,PRD003,Helmet,50,S,01-01-2023,
+4,PRD004,Bike Lock,25,S,01-01-2023,
+5,PRD005,Touring Bike,650,T,01-01-2023,

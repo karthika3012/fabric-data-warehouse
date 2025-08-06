@@ -1,0 +1,6 @@
+cst_id,cst_key,cst_firstname,cst_lastname,cst_gndr,cst_marital_status,cst_create_date 
+1,CUST001,John,Smith,M,S,2023-01-15
+2,CUST002,Jane,Johnson,F,M,2023-01-16
+3,CUST003,Bob,Williams,M,M,2023-01-17
+4,CUST004,Alice,Brown,F,S,2023-01-18
+5,CUST005,Charlie,Davis,M,M,2023-01-19
